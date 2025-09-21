@@ -1,0 +1,95 @@
+/* Заголовок страницы */
+#page-title {
+  text-align: center;
+  color: darkgreen;
+  margin-bottom: 20px;
+}
+
+/* Таблица */
+table {
+  width: 60%;
+  margin: 0 auto 40px auto; /* выравнивание по центру */
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  background-color: #b4dcff;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+td {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+/* Чередование строк */
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+tbody tr:nth-child(odd) {
+  background-color: #c1bfbf;
+}
+
+/* Выделенная строка */
+.highlight-row {
+  background-color: #fff2db;
+}
+
+/* Форма */
+#feedback-form {
+  width: 350px;
+  margin: 0 auto; /* центрирование */
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Заголовок формы */
+#feedback-form h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: darkgreen;
+}
+
+/* Подписи */
+label {
+  font-weight: bold;
+}
+
+/* Поля ввода и селект */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 95%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+/* Дополнительный класс */
+.form-label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Кнопка */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: darkgreen;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: navy;
+}
